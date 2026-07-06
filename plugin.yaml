@@ -14,7 +14,7 @@ requires_env:
   - name: UNICHAT_ADMIN_TOKEN
     description: "UniChat admin token for API authentication"
     prompt: "UniChat admin token"
-    password: false
+    password: true
   - name: UNICHAT_WEBHOOK_SECRET
     description: "Secret for verifying webhook signatures"
     prompt: "UniChat webhook secret"
