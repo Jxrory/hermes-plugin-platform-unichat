@@ -1,0 +1,34 @@
+name: unichat-platform
+label: UniChat
+kind: platform
+version: 1.0.0
+description: >
+  UniChat Agent Bot adapter for Hermes Agent.
+  Receives incoming events from UniChat and replies via the UniChat API.
+author: Rory
+requires_env:
+  - name: UNICHAT_BASE_URL
+    description: "UniChat server URL (e.g. https://unichat.example.com)"
+    prompt: "UniChat base URL"
+    password: false
+  - name: UNICHAT_ADMIN_TOKEN
+    description: "UniChat admin token for API authentication"
+    prompt: "UniChat admin token"
+    password: false
+  - name: UNICHAT_WEBHOOK_SECRET
+    description: "Secret for verifying webhook signatures"
+    prompt: "UniChat webhook secret"
+    password: true
+optional_env:
+  - name: UNICHAT_WEBHOOK_PORT
+    description: "Local port for the webhook listener (default 8647)"
+    prompt: "Webhook listen port"
+    password: false
+  - name: UNICHAT_WEBHOOK_PATH
+    description: "URL path for webhook (default /webhooks/unichat)"
+    prompt: "Webhook path"
+    password: false
+  - name: UNICHAT_WEBHOOK_HOST
+    description: "Listen address (default 0.0.0.0)"
+    prompt: "Listen host"
+    password: false
